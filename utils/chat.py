@@ -20,7 +20,7 @@ def generate_general_answer(client, messages, user_text):
     })
 
     response = client.models.generate_content_stream(
-        model="gemini-3.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=history,
         config={
             "system_instruction": """
