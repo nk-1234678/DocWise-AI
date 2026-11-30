@@ -57,7 +57,7 @@ Now provide a helpful, accurate and well-structured answer.
 """
 
     response = client.models.generate_content_stream(
-        model="gemini-3.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt
     )
 
